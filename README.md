@@ -24,3 +24,9 @@ SMS Spam Collection Dataset
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+
+## Live Demo
+
+## Live Demo
+
+https://spam-email-classifier-yz94vadegdaqvindqczptt.streamlit.app/
