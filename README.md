@@ -1,7 +1,7 @@
 # Spam Email Classifier
 
 A Machine Learning project that detects whether a message is Spam or Ham using NLP techniques and Scikit-learn.
-
+It Identifies the spam mails for the attackers.
 ## Features
 - Text preprocessing using NLTK
 - TF-IDF Vectorization
